@@ -1,0 +1,97 @@
+🧾 HR Analytics – Predicting Employee Attrition
+#### 1. Abstract
+
+This project analyzes and predicts employee attrition using HR data.
+The main objective is to identify key factors influencing resignations and to build a predictive model that helps the organization forecast potential attrition risks.
+Using Python for data preprocessing, machine learning, and Power BI for visualization, this project delivers actionable insights for HR teams to improve retention strategies.
+
+
+#### 2. Introduction
+
+Employee turnover can lead to increased costs and decreased productivity.
+This analysis explores patterns in employee data such as Department, Job Role, Monthly Income, Years at Company, and Work Life Balance to determine the main causes of attrition and predict future trends.
+By combining statistical exploration and predictive modeling, HR departments can take proactive steps to retain valuable employees.
+
+
+#### 3. Tools and Technologies Used
+Category	Tools / Libraries
+Language	Python (Google Colab)
+Libraries	pandas, numpy, scikit-learn, matplotlib, seaborn, imbalanced-learn
+Visualization	Power BI
+Machine Learning Models	Logistic Regression, Random Forest Classifier
+Files Used	HR dataset (.csv), model output (.csv for Power BI)
+
+
+#### 4. Steps Involved in Building the Project
+
+	Step 1: Data Loading and Preprocessing
+
+Imported HR dataset into Google Colab.
+
+Checked for missing and duplicate records.
+
+Converted categorical variables using LabelEncoder/OneHotEncoder.
+
+Target variable Attrition mapped from Yes/No → 1/0.
+
+	Step 2: Exploratory Data Analysis (EDA)
+
+Visualized attrition by Department, Gender, Job Role, and Years at Company.
+
+Observed higher attrition in Sales and R&D departments.
+
+Found that employees with lower monthly income and higher overtime showed increased likelihood to leave.
+
+	Step 3: Model Building and Evaluation
+
+Split the dataset into training and testing sets.
+
+Trained Logistic Regression and Random Forest models.
+
+Evaluated using accuracy, confusion matrix, and classification report.
+
+Random Forest Classifier achieved the best performance.
+
+Exported predictions (including Predicted Attrition, Attrition Probability, Risk Level) to a CSV file for visualization.
+
+	Step 4: Power BI Dashboard Creation
+
+Two interactive dashboards were developed:
+
+🔹 Dashboard 1 – Overview
+
+KPIs: Total Employees, Attrition Rate, Average Monthly Income.
+
+Charts: Attrition by Department, Gender, Job Role, and Years at Company.
+
+Slicers for Department, Job Role, Gender, and Marital Status.
+
+🔹 Dashboard 2 – Department & Demographics
+
+Stacked bar chart: Attrition by Department and Risk Level.
+
+Scatter plot: Monthly Income vs Years at Company colored by attrition.
+
+Bar chart: Average Attrition Probability by Job Role.
+
+Filters for Department, Gender, and Risk Level.
+
+
+
+#### 5. Conclusion
+
+The project successfully identifies and predicts employee attrition patterns.
+Key findings include:
+
+Higher attrition among employees with low job satisfaction, low income, and high overtime.
+
+Sales and R&D departments experience the most turnover.
+
+Predictive modeling using Random Forest enables early identification of at-risk employees.
+
+Outcome:
+The combined use of machine learning and Power BI provides HR teams with an effective analytical tool for data-driven retention strategies.
+
+Prepared By: Lilly Pushpam A
+Organization: Elevate Labs – Data Analytics Internship
+Date: October 2025
